@@ -1,0 +1,15 @@
+$primary: #1db954;
+$black: #121212;
+$dark-grey: #181818;
+$light-grey: #282828;
+$text-main: #ffffff;
+$text-secondary: #b3b3b3;
+$nav-width: 240px;
+$player-height: 90px;
+$transition-smooth: all 0.3s ease-in-out;
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

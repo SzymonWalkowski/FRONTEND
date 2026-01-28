@@ -1,0 +1,47 @@
+@use "../variables" as *;
+
+.favorites-view {
+  min-height: 100%;
+  background: linear-gradient(to bottom, #450af588 0%, $black 40%); // Fioletowy blask u góry
+
+  .favorites-header {
+    display: flex;
+    align-items: flex-end;
+    gap: 24px;
+    padding: 60px 32px 30px;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.2) 100%);
+
+    .favorites-icon-box {
+      width: 232px;
+      height: 232px;
+      background: linear-gradient(135deg, #450af5 0%, #c4efd9 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    .header-text {
+      color: white;
+
+      p { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
+      h1 { font-size: 6rem; font-weight: 900; margin: 0; letter-spacing: -4px; line-height: 1; }
+      .stats { font-size: 0.9rem; font-weight: 500; margin-top: 20px; color: rgba(255,255,255,0.8); }
+    }
+  }
+
+  .tracks-container {
+    padding: 32px;
+    background: rgba(0,0,0,0.1);
+
+    .empty-favorites {
+      text-align: center;
+      padding: 100px 0;
+      color: $text-secondary;
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+  }
+}

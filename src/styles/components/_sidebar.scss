@@ -1,0 +1,108 @@
+@use "../variables" as *;
+
+.sidebar-container {
+  width: $nav-width;
+  background-color: $black;
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  .logo h1 {
+    color: $primary;
+    font-size: 2rem;
+    font-weight: 800;
+  }
+
+  .menu-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: $text-secondary;
+    transition: $transition-smooth;
+    font-weight: 600;
+
+    &:hover, &.active {
+      color: $text-main;
+    }
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  .playlist-actions {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .action-btn {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      color: $text-secondary;
+      font-weight: 600;
+      transition: $transition-smooth;
+
+      &:hover {
+        color: $text-main;
+      }
+    }
+  }
+}
+
+.playlists-separator {
+  height: 1px;
+  background: $light-grey;
+  margin: 10px 0;
+  width: 100%;
+}
+
+.playlists-scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  margin-right: -10px;
+  padding-right: 10px;
+
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .custom-playlists {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .playlist-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: $text-secondary;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: $transition-smooth;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+
+      svg {
+        flex-shrink: 0;
+      }
+
+      &:hover, &.active {
+        color: $text-main;
+      }
+    }
+  }
+}

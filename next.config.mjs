@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+    sassOptions: {
+        // To pozwoli na importy typu @use "variables" bez podawania całej ścieżki
+        includePaths: ['./src/styles'],
+    },
 };
 
 export default nextConfig;

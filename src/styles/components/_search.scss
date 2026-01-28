@@ -1,0 +1,53 @@
+@use "../variables" as *;
+
+.search-page {
+  padding: 0; // Pasek dotyka krawędzi
+
+  .search-header-container {
+    padding: 16px 32px;
+    background: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(10px); // Efekt rozmycia tła pod paskiem
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+      background: white; // Białe tło paska
+      border-radius: 500px;
+      padding: 10px 20px;
+      width: 100%;
+      max-width: 400px;
+      gap: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+      input {
+        border: none;
+        background: transparent;
+        color: #121212; // Czarny tekst w białym pasku
+        font-size: 1rem;
+        font-weight: 500;
+        width: 100%;
+
+        &:focus {
+          outline: none;
+        }
+
+        &::placeholder {
+          color: #757575;
+        }
+      }
+    }
+  }
+
+  .search-results-section {
+    padding: 32px;
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      color: white;
+    }
+  }
+}

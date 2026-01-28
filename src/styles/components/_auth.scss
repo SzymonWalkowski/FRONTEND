@@ -1,0 +1,102 @@
+@use "../variables" as *;
+
+.auth-wrapper {
+  height: 100vh;
+  width: 100vw;
+  @include flex-center;
+  background: linear-gradient(to bottom, $dark-grey, #000);
+}
+
+.auth-card {
+  background-color: $black;
+  padding: 40px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+
+  h1 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+  .auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+
+      label {
+        font-size: 0.9rem;
+        font-weight: 700;
+      }
+
+      input {
+        background-color: #121212;
+        border: 1px solid $text-secondary;
+        padding: 12px;
+        border-radius: 4px;
+        color: white;
+        font-size: 1rem;
+        transition: $transition-smooth;
+
+        &:focus {
+          border-color: $primary;
+          outline: none;
+        }
+      }
+
+      .error {
+        color: #e91429;
+        font-size: 0.8rem;
+      }
+    }
+
+    .auth-submit {
+      background-color: $primary;
+      color: black;
+      font-weight: 700;
+      padding: 14px;
+      border-radius: 500px;
+      font-size: 1rem;
+      margin-top: 10px;
+      transition: transform 0.1s ease;
+
+      &:hover {
+        transform: scale(1.02);
+        filter: brightness(1.1);
+      }
+    }
+  }
+
+  p {
+    text-align: center;
+    color: $text-secondary;
+    font-size: 0.9rem;
+
+    a {
+      color: $text-main;
+      text-decoration: underline;
+      font-weight: 600;
+    }
+  }
+}
+
+.error-msg {
+  color: #ff4444;
+  font-size: 0.75rem;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+input.input-error {
+  border: 1px solid #ff4444 !important;
+}
